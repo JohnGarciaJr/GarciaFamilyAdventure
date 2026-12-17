@@ -1,7 +1,7 @@
 # 🏰 The Garcia Family Adventure — Trip Countdown
 
 A little single-page website that counts down to our family trip to
-**Walt Disney World** (All-Star Sports Resort, Nov 21–28, 2026), with a retro
+**Walt Disney World** (All-Star Sports Resort, Mar 6–13, 2027), with a retro
 8-bit "side quest" callout for our **Universal Studios / Super Nintendo Land**
 day. Built as a self-contained `index.html` so it can run anywhere with no setup.
 
@@ -41,11 +41,11 @@ the publish directory set to the repo root. It will auto-deploy on every push.
 All the easy edits live at the top of the `<script>` block in `index.html`:
 
 ```js
-const TRIP  = { year:2026, month:11, day:20, hour:8, minute:0 };  // departure morning
-const START = { year:2026, month:6,  day:1,  hour:0, minute:0 };  // when the countdown began
+const TRIP  = { year:2027, month:3,  day:5,  hour:5, minute:0 };  // departure morning
+const START = { year:2026, month:12, day:17, hour:0, minute:0 };  // when the countdown began
 ```
 
-Months are written **1–12** like a normal calendar (November = `11`).
+Months are written **1–12** like a normal calendar (March = `3`).
 Resort name, trip dates, and the side-quest text are plain HTML further down —
 search for the text you want to change.
 
@@ -57,4 +57,4 @@ search for the text you want to change.
 
 ---
 
-Made with love and a bit of fairy dust. See you in November. ✨
+Made with love and a bit of fairy dust. See you at Spring Break. ✨
