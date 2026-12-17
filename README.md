@@ -1,7 +1,7 @@
 # 🏰 The Garcia Family Adventure — Trip Countdown
 
 A little single-page website that counts down to our family trip to
-**Walt Disney World** (All-Star Sports Resort, Mar 6–13, 2027), with a retro
+**Walt Disney World** (Art of Animation Resort, Cars Family Suite, Mar 6–13, 2027), with a retro
 8-bit "side quest" callout for our **Universal Studios / Super Nintendo Land**
 day. Built as a self-contained `index.html` so it can run anywhere with no setup.
 
